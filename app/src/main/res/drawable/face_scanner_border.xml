@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fondo transparente -->
+    <solid android:color="@android:color/transparent" />
+
+    <!-- Borde verde brillante estilo escáner -->
+    <stroke
+        android:width="2dp"
+        android:color="#00E676" />
+
+    <!-- Esquinas redondeadas para darle estética moderna -->
+    <corners android:radius="24dp" />
+</shape>
