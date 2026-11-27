@@ -1,109 +1,114 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/registerRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#090C10"
-    android:padding="20dp"
+    android:fillViewport="true"
     tools:context=".RegisterActivity">
 
-    <TextView
-        android:id="@+id/txtRegisterTitle"
-        android:layout_width="0dp"
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Registro y Consentimiento"
-        android:textColor="#F8FAFC"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <TextView
-        android:id="@+id/txtRegisterSubtitle"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="Almacena tus datos y 3 embeddings cifrados con Android Keystore"
-        android:textColor="#94A3B8"
-        android:textSize="14sp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/txtRegisterTitle" />
-
-    <LinearLayout
-        android:id="@+id/cardRegisterForm"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:background="@drawable/bg_glass_card"
-        android:orientation="vertical"
-        android:padding="18dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/txtRegisterSubtitle">
-
-        <EditText
-            android:id="@+id/edtUsername"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:backgroundTint="#38BDF8"
-            android:hint="Nuevo usuario"
-            android:inputType="textPersonName"
-            android:textColor="#F8FAFC"
-            android:textColorHint="#64748B" />
-
-        <EditText
-            android:id="@+id/edtPassword"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:backgroundTint="#38BDF8"
-            android:hint="Contraseña (mín. 4 caracteres)"
-            android:inputType="textPassword"
-            android:textColor="#F8FAFC"
-            android:textColorHint="#64748B" />
-
-        <CheckBox
-            android:id="@+id/chkConsent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:buttonTint="#00E676"
-            android:text="Acepto el consentimiento informado para el procesamiento y cifrado de mis embeddings faciales"
-            android:textColor="#E2E8F0"
-            android:textSize="13sp" />
-
-        <Button
-            android:id="@+id/btnShowConsent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:backgroundTint="#1E293B"
-            android:text="Leer consentimiento informado"
-            android:textColor="#7DD3FC" />
+        android:padding="20dp">
 
         <TextView
-            android:id="@+id/txtRegisterStatus"
-            android:layout_width="match_parent"
+            android:id="@+id/txtRegisterTitle"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Requiere foto de referencia validada en la pantalla principal"
-            android:textColor="#CBD5E1"
-            android:textSize="13sp" />
+            android:text="Registro y Consentimiento"
+            android:textColor="#F8FAFC"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
-        <Button
-            android:id="@+id/btnRegisterUser"
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/txtRegisterSubtitle"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:backgroundTint="#00E676"
-            android:text="Guardar registro cifrado"
-            android:textColor="#090C10"
-            android:textStyle="bold" />
-    </LinearLayout>
+            android:layout_marginTop="4dp"
+            android:text="Almacena tus datos y 3 embeddings cifrados con Android Keystore"
+            android:textColor="#94A3B8"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtRegisterTitle" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout
+            android:id="@+id/cardRegisterForm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_glass_card"
+            android:orientation="vertical"
+            android:padding="18dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtRegisterSubtitle">
+
+            <EditText
+                android:id="@+id/edtUsername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#38BDF8"
+                android:hint="Nuevo usuario"
+                android:inputType="textPersonName"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="#F8FAFC"
+                android:textColorHint="#64748B" />
+
+            <EditText
+                android:id="@+id/edtPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#38BDF8"
+                android:hint="Contraseña (mín. 4 car.)"
+                android:inputType="textPassword"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:textColor="#F8FAFC"
+                android:textColorHint="#64748B" />
+
+            <CheckBox
+                android:id="@+id/chkConsent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:buttonTint="#00E676"
+                android:gravity="top|start"
+                android:paddingStart="4dp"
+                android:text="Acepto el consentimiento informado para el procesamiento y cifrado de mis embeddings faciales"
+                android:textColor="#E2E8F0"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnShowConsent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#1E293B"
+                android:text="Leer consentimiento informado"
+                android:textColor="#7DD3FC" />
+
+
+
+            <Button
+                android:id="@+id/btnRegisterUser"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#00E676"
+                android:text="Guardar registro "
+                android:textColor="#090C10"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

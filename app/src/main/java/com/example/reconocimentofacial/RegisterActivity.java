@@ -40,7 +40,7 @@ public class RegisterActivity extends AppCompatActivity {
         chkConsent = findViewById(R.id.chkConsent);
         btnShowConsent = findViewById(R.id.btnShowConsent);
         btnRegisterUser = findViewById(R.id.btnRegisterUser);
-        txtRegisterStatus = findViewById(R.id.txtRegisterStatus);
+
 
         storageManager = new SecureStorageManager(this);
         executorService = Executors.newSingleThreadExecutor();
